@@ -1,39 +1,15 @@
-Hola 👋 Soy Máximo Santino
+Técnico en Informática (egreso dic 2026), orientado a soporte IT, redes e infraestructura. Portfolio: [maximosantino.com.ar](https://maximosantino.com.ar)
 
-Estudiante de Técnico en Informática con interés en:
+**Stack:** Cisco IOS/Catalyst · Cisco WLC · FortiGate · MikroTik · Windows Server 2022 · Linux · Proxmox · Docker · Zabbix
 
-Infraestructura IT
-Redes Cisco
-Linux
-Virtualización
-Proxmox
-Docker
-Actualmente estoy trabajando en
+**Documentado**
+- [MS-Lab](https://github.com/santini456/MS-Lab) (etapa 1)
+- packet-tracer-labs (próximamente) <!-- TODO: link a https://github.com/santini456/packet-tracer-labs cuando el repo exista -->
 
-🖥️ MS-LAB
+**En curso**
+- OSPF (área única, Cisco ↔ MikroTik)
+- GPOs en Active Directory
 
-Mi laboratorio de infraestructura IT donde documento implementaciones reales utilizando equipos Cisco y servidores virtualizados.
-
-Tecnologías
-Cisco
-Linux
-Windows
-Proxmox
-Docker
-SSH
-Samba
-Networking
-Proyecto principal
-
-➡️ MS-LAB
-
-Actualmente aprendiendo
-ACL
-Active Directory
-VPN
-RIP
-DNS
-Wireless
-
-
-LinkedIn: https://www.linkedin.com/in/maximo-santino-alincastro-piscazzi-b065732ab/
+**Próximos proyectos**
+- Despliegue físico de una red con redundancia VRRP para un auditorio
+- Terminación de rack y cableado de una sala de informática
